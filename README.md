@@ -70,19 +70,19 @@ This order was confirmed in the debugger with the GDB command `x/8xb &qword_valu
 
 Screenshot 1: registers at the breakpoint on `xor rax, rax`. `rbx = 0x1234`, `rcx = 0x12345678`, `rdx = 0x5` (the remainder from the division), `rsi = 0x7d` (125), `rdi = 0x8`. `rax` still holds the signed result -29, which is why it shows `0xfffff...`.
 
-![Registers](docs/screenshots/01_registers.png)
+![Registers](docs/screenshot/01_registers.png)
 
 Screenshot 2: the bytes of `qword_value` in memory, in little-endian order: 88 77 66 55 44 33 22 11.
 
-![qword_value in memory](docs/screenshots/02_memory_qword.png)
+![qword_value in memory](docs/screenshot/02_memory_qword.png)
 
 Screenshot 3: the copies stored in `.bss`: `0x2a`, `0x1234`, `0x12345678`, `0x1122334455667788`, `0x7d`, `0x8`. They match the original values.
 
-![Copies in .bss](docs/screenshots/03_memory_copies.png)
+![Copies in .bss](docs/screenshot/03_memory_copies.png)
 
 Screenshot 4: results of the calculations in memory: 133, 117, 1000, 15 (quotient), 5 (remainder) and -29 (signed result).
 
-![Results in memory](docs/screenshots/04_memory_results.png)
+![Results in memory](docs/screenshot/04_memory_results.png)
 
 ## E. Instructions to Assemble and Run
 
